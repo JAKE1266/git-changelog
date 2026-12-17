@@ -1,3 +1,4 @@
+> **宸插苟鍏?[devkit](https://github.com/JAKE1266/devkit)锛岃浣跨敤 `devkit changelog`** 鈥?鏈粨搴撲繚鐣欎负鍘嗗彶鍙傝€冦€俙n
 # git-changelog
 
 > 零依赖的 Conventional Commits 变更日志生成器 —— 读本地 git log，自动分组、提取破坏性变更、生成 GitHub 链接，输出 Markdown 或纯文本。
